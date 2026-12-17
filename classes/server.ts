@@ -46,7 +46,12 @@ export default class Server {
     });
   }
 
-  start(callback: Function) {
-    this.httpServer.listen(this.port, callback());
+  start(onListening: (port: number) => void): void {
+    this.httpServer.listen(this.port, () => {
+      const boundAddress = this.httpServer.address();
+      if (boundAddress && typeof boundAddress !== "string") {
+        onListening(boundAddress.port);
+      }
+    });
   }
 }
