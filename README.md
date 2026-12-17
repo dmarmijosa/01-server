@@ -1,5 +1,11 @@
 # Socket-server
 
+![Node.js](https://img.shields.io/badge/Node.js-22%20or%2024-339933?logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4-333333?logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?logo=socketdotio&logoColor=white)
+![Pruebas con node:test](https://img.shields.io/badge/pruebas-node%3Atest-339933)
+
 Servidor de ejemplo de chat en tiempo real con TypeScript, Express y Socket.IO.
 Está pensado para desarrollo local: no incluye autenticación.
 
