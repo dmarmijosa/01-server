@@ -1,5 +1,4 @@
 import Server from "./classes/server";
-import { SERVER_PORT } from "./global/enviroment";
 import router from "./routes/routes";
 import bodyParser from "body-parser";
 import cors from 'cors';
@@ -16,6 +15,6 @@ server.app.use(cors({
 }))
 //Rutas
 server.app.use("/", router);
-server.start(() => {
-  console.log(`SERVIDOR CORRIENDO EN EL PUERTO ${SERVER_PORT}`);
+server.start((listeningPort) => {
+  console.log(`SERVIDOR CORRIENDO EN EL PUERTO ${listeningPort}`);
 });
